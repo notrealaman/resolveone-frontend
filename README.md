@@ -1,70 +1,124 @@
-# Getting Started with Create React App
+# 🏙 ResolveOne – Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ResolveOne is a **dual-impact platform** designed to empower citizens and individuals by providing easy systems for reporting and resolving **civic issues** (like potholes, streetlights, garbage) and sharing **personal struggles** anonymously for timely support.  
+This repository contains the **frontend codebase** built using **React.js / React Native**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### Civic Issue Reporting
+- 📍 Report civic problems with **photo, GPS auto-tagging, and description**
+- 🗺 Interactive **live map** showing reported issues
+- 🔔 Track complaint progress with **real-time updates and notifications**
+- 🏢 Reports automatically routed to **relevant departments**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Mental Health Support
+- 🔒 Share problems **anonymously** without fear of judgment
+- 🤖 AI/NLP detects **threat level** in posts
+- 👥 Community reactions & support system
+- 📬 Direct follow-up from support team in serious cases
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Shared Features
+- Responsive, **mobile-first UI**
+- Simple and intuitive navigation
+- Integration-ready with backend APIs
+- Scalable architecture for future modules
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠 Tech Stack
 
-### `npm run build`
+- **React.js / React Native** – Frontend framework
+- **Redux Toolkit / Context API** – State management
+- **Axios / Fetch API** – API communication
+- **React Router DOM** – Routing
+- **TailwindCSS / Material UI** – Styling
+- **Map APIs (Google Maps/Leaflet)** – Civic issue mapping
+- **Firebase** – Notifications & optional auth
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
 
-### `npm run eject`
+resolveone-frontend/
+│── public/              # Static assets
+│── src/
+│   │── assets/          # Images, icons
+│   │── components/      # Reusable UI components
+│   │── pages/           # Page-level components
+│   │── hooks/           # Custom hooks
+│   │── services/        # API services
+│   │── store/           # Redux/Context store
+│   │── utils/           # Helper functions
+│   │── App.js           # Root app component
+│   │── index.js         # Entry point
+│── package.json         # Dependencies & scripts
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+````
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## ⚡ Installation & Setup
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/your-username/resolveone-frontend.git
+   cd resolveone-frontend
+````
 
-## Learn More
+2. **Install dependencies**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+   ```bash
+   npm install
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. **Start development server**
 
-### Code Splitting
+   ```bash
+   npm start
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. **Build for production**
 
-### Analyzing the Bundle Size
+   ```bash
+   npm run build
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🔗 API Integration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* The frontend communicates with the **ResolveOne Backend API**.
+* Configure API base URL in `.env` file:
 
-### Advanced Configuration
+```
+REACT_APP_API_URL=http://localhost:5000/api
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🤝 Team Members
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* **Aman Prajapati (Leader)** – Coding, Producing, Pitch
+* **Deepanshu** – Coding & Development
+* **Harshit** – Testing & QA
+* **Abhi Kumar** – Testing & QA
+* **Dhruv Sangwan** – Project Management
+* **Nancy** – Pitch & Communication
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📜 License
+
+This project is licensed under the **MIT License** – free to use, modify, and distribute.
+
+---
+
+## 🌟 Acknowledgments
+
+* Built as part of a **Hackathon Project**
+* Focused on **civic engagement and mental well-being**
+* Empowering communities by ensuring **every problem is heard and resolved**
